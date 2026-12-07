@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Aiperi (Mika-shi) — Fullstack Developer Banner" width="100%" />
+  <img src="./assets/banner.svg?v=2" alt="Aiperi (Mika-shi) — Fullstack Developer Banner" width="100%" />
 </p>
 
 <p align="center">
@@ -65,11 +65,9 @@ I'm **Aiperi**, a **Fullstack Developer** working with **C# / .NET** on the back
 
 ### Projects
 
-> *Building new public C# fullstack web projects — repositories coming soon.*
-
-| Project | Stack | Status |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| **Upcoming C# Fullstack Web App** | `C#` · `.NET 10` · `ASP.NET Core` · `Web UI` | *In progress* |
+| **[DevVault](https://github.com/Mika-shi/DevVault)** | Bilingual (EN/RU) interview prep flashcards & reusable code snippets hub with JSON backup | `.NET 10` · `ASP.NET Core MVC` · `EF Core` · `SQLite` · `xUnit` · `Docker` |
 
 ---
 
