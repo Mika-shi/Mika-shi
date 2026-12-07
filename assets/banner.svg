@@ -255,7 +255,7 @@
   <!-- Top Cozy Status Tag with Handle -->
   <rect x="360" y="34" width="268" height="26" rx="13" fill="#2c3a29" stroke="#588157" stroke-width="1.5" />
   <circle cx="376" cy="47" r="4" fill="#a7c957" />
-  <text x="388" y="51.5" fill="#d8e2dc" font-size="11.5" font-weight="600" letter-spacing="0.6" class="mono">@Mika-shi  •  COZY FULLSTACK</text>
+  <text x="388" y="51.5" fill="#d8e2dc" font-size="11.5" font-weight="600" letter-spacing="0.6" class="mono">@Mika-shi  •  FULLSTACK DEV</text>
 
   <!-- Name -->
   <text x="360" y="102" fill="#faedcd" font-size="35" font-weight="800" class="sans">Hi, I'm Aiperi</text>
@@ -312,29 +312,29 @@
     <circle cx="13" cy="14" r="3.5" fill="#e9c46a" />
     <text x="23" y="18.5" fill="#faedcd" font-size="12" font-weight="700" class="mono">HTML/CSS</text>
 
-    <!-- JavaScript -->
-    <rect x="102" y="0" width="106" height="28" rx="7" fill="#2f251b" stroke="#dda15e" stroke-width="1.5" />
-    <circle cx="115" cy="14" r="3.5" fill="#e9c46a" />
-    <text x="125" y="18.5" fill="#faedcd" font-size="12" font-weight="700" class="mono">JavaScript</text>
+    <!-- JS / jQuery -->
+    <rect x="100" y="0" width="112" height="28" rx="7" fill="#2f251b" stroke="#dda15e" stroke-width="1.5" />
+    <circle cx="113" cy="14" r="3.5" fill="#e9c46a" />
+    <text x="123" y="18.5" fill="#faedcd" font-size="12" font-weight="700" class="mono">JS / jQuery</text>
 
     <!-- Bootstrap -->
-    <rect x="216" y="0" width="98" height="28" rx="7" fill="#2f251b" stroke="#dda15e" stroke-width="1.5" />
-    <circle cx="229" cy="14" r="3.5" fill="#e9c46a" />
-    <text x="239" y="18.5" fill="#faedcd" font-size="12" font-weight="700" class="mono">Bootstrap</text>
+    <rect x="220" y="0" width="96" height="28" rx="7" fill="#2f251b" stroke="#dda15e" stroke-width="1.5" />
+    <circle cx="233" cy="14" r="3.5" fill="#e9c46a" />
+    <text x="243" y="18.5" fill="#faedcd" font-size="12" font-weight="700" class="mono">Bootstrap</text>
 
     <!-- Docker -->
-    <rect x="322" y="0" width="80" height="28" rx="7" fill="#263224" stroke="#84a98c" stroke-width="1.5" />
-    <circle cx="335" cy="14" r="3.5" fill="#84a98c" />
-    <text x="345" y="18.5" fill="#f4f1ea" font-size="12" font-weight="700" class="mono">Docker</text>
+    <rect x="324" y="0" width="78" height="28" rx="7" fill="#263224" stroke="#84a98c" stroke-width="1.5" />
+    <circle cx="337" cy="14" r="3.5" fill="#84a98c" />
+    <text x="347" y="18.5" fill="#f4f1ea" font-size="12" font-weight="700" class="mono">Docker</text>
 
     <!-- Figma -->
-    <rect x="410" y="0" width="74" height="28" rx="7" fill="#2f251b" stroke="#e07a5f" stroke-width="1.5" />
+    <rect x="410" y="0" width="72" height="28" rx="7" fill="#2f251b" stroke="#e07a5f" stroke-width="1.5" />
     <circle cx="423" cy="14" r="3.5" fill="#e07a5f" />
     <text x="433" y="18.5" fill="#faedcd" font-size="12" font-weight="700" class="mono">Figma</text>
 
     <!-- Git -->
-    <rect x="492" y="0" width="62" height="28" rx="7" fill="#263224" stroke="#84a98c" stroke-width="1.5" />
-    <circle cx="505" cy="14" r="3.5" fill="#84a98c" />
-    <text x="515" y="18.5" fill="#f4f1ea" font-size="12" font-weight="700" class="mono">Git</text>
+    <rect x="490" y="0" width="58" height="28" rx="7" fill="#263224" stroke="#84a98c" stroke-width="1.5" />
+    <circle cx="503" cy="14" r="3.5" fill="#84a98c" />
+    <text x="513" y="18.5" fill="#f4f1ea" font-size="12" font-weight="700" class="mono">Git</text>
   </g>
 </svg>
