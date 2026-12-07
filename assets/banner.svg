@@ -1,0 +1,340 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="Aiperi (Mika-shi) - Fullstack Developer Banner">
+  <defs>
+    <!-- Deep mossy forest to warm candlelight background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#192118" />
+      <stop offset="52%" stop-color="#263123" />
+      <stop offset="100%" stop-color="#36281c" />
+    </linearGradient>
+
+    <!-- Warm window twilight sky -->
+    <linearGradient id="windowSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1d2d28" />
+      <stop offset="60%" stop-color="#2f4a3c" />
+      <stop offset="100%" stop-color="#587458" />
+    </linearGradient>
+
+    <!-- Warm lantern radial glow -->
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd166" stop-opacity="0.48" />
+      <stop offset="45%" stop-color="#dda15e" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#dda15e" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Subtle monitor screen glow -->
+    <radialGradient id="screenGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a3b18a" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#a3b18a" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Clip for arched window -->
+    <clipPath id="windowClip">
+      <path d="M 60 154 L 60 88 A 42 42 0 0 1 144 88 L 144 154 Z" />
+    </clipPath>
+
+    <style>
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.82; }
+        50% { opacity: 1; }
+      }
+      @keyframes steamRise {
+        0% { transform: translateY(0px); opacity: 0.75; }
+        50% { transform: translateY(-5px); opacity: 0.45; }
+        100% { transform: translateY(-10px); opacity: 0; }
+      }
+      @keyframes spiritBob {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-3px); }
+      }
+      .firefly-1 { animation: floatSlow 3.4s ease-in-out infinite; }
+      .firefly-2 { animation: floatSlow 4.2s ease-in-out 0.8s infinite; }
+      .lantern-halo { animation: pulseGlow 3s ease-in-out infinite; }
+      .steam { animation: steamRise 2.6s ease-out infinite; }
+      .spirit { animation: spiritBob 2.8s ease-in-out infinite; }
+      .spirit-delay { animation: spiritBob 3.1s ease-in-out 0.7s infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Rounded Canvas -->
+  <rect x="0" y="0" width="960" height="300" rx="18" fill="url(#bgGrad)" />
+
+  <!-- Subtle Pixel Grid Texture -->
+  <g opacity="0.06" fill="#a3b18a">
+    <rect x="20" y="20" width="4" height="4" /><rect x="60" y="20" width="4" height="4" /><rect x="100" y="20" width="4" height="4" />
+    <rect x="40" y="40" width="4" height="4" /><rect x="80" y="40" width="4" height="4" /><rect x="400" y="26" width="4" height="4" />
+    <rect x="440" y="26" width="4" height="4" /><rect x="880" y="34" width="4" height="4" /><rect x="920" y="54" width="4" height="4" />
+    <rect x="520" y="264" width="4" height="4" /><rect x="680" y="274" width="4" height="4" /><rect x="840" y="264" width="4" height="4" />
+  </g>
+
+  <!-- Cozy Pixel Wooden Frame -->
+  <rect x="8" y="8" width="944" height="284" rx="14" fill="none" stroke="#5c3d22" stroke-width="6" />
+  <rect x="13" y="13" width="934" height="274" rx="10" fill="none" stroke="#8a5a32" stroke-width="2" />
+  <rect x="17" y="17" width="926" height="266" rx="8" fill="none" stroke="#3a4a35" stroke-width="1.5" opacity="0.85" />
+
+  <!-- Top-Left & Top-Right Hanging Mossy Vines (Crisp Pixel Clusters) -->
+  <g shape-rendering="crispEdges">
+    <!-- Left vine -->
+    <rect x="20" y="16" width="12" height="12" fill="#3a5a40" />
+    <rect x="32" y="16" width="12" height="8" fill="#588157" />
+    <rect x="44" y="16" width="12" height="12" fill="#3a5a40" />
+    <rect x="20" y="28" width="8" height="16" fill="#588157" />
+    <rect x="28" y="28" width="8" height="10" fill="#a3b18a" />
+    <rect x="20" y="44" width="6" height="12" fill="#3a5a40" />
+    <rect x="44" y="28" width="6" height="8" fill="#a3b18a" />
+    <rect x="26" y="36" width="4" height="4" fill="#e9c46a" />
+
+    <!-- Right vine -->
+    <rect x="896" y="16" width="14" height="10" fill="#3a5a40" />
+    <rect x="910" y="16" width="14" height="12" fill="#588157" />
+    <rect x="924" y="16" width="16" height="16" fill="#3a5a40" />
+    <rect x="928" y="32" width="12" height="14" fill="#588157" />
+    <rect x="932" y="46" width="8" height="12" fill="#3a5a40" />
+    <rect x="916" y="28" width="8" height="8" fill="#a3b18a" />
+    <rect x="920" y="32" width="4" height="4" fill="#e9c46a" />
+  </g>
+
+  <!-- ==================== LEFT COZY SCENE (x: 32..340) ==================== -->
+  <rect x="32" y="30" width="304" height="240" rx="10" fill="#251d16" opacity="0.65" stroke="#4a3423" stroke-width="2" />
+
+  <!-- Subtle Horizontal Wood Plank Lines -->
+  <g stroke="#362519" stroke-width="1.5" opacity="0.65">
+    <line x1="34" y1="68" x2="334" y2="68" />
+    <line x1="34" y1="108" x2="334" y2="108" />
+    <line x1="34" y1="148" x2="334" y2="148" />
+    <line x1="34" y1="188" x2="334" y2="188" />
+  </g>
+
+  <!-- Arched Cottage Window -->
+  <path d="M 54 160 L 54 88 A 48 48 0 0 1 150 88 L 150 160 Z" fill="#5c3d22" />
+  <g clip-path="url(#windowClip)">
+    <rect x="56" y="40" width="94" height="120" fill="url(#windowSky)" />
+    <g shape-rendering="crispEdges">
+      <rect x="72" y="60" width="3" height="3" fill="#faedcd" />
+      <rect x="122" y="54" width="3" height="3" fill="#e9c46a" />
+      <rect x="96" y="72" width="2" height="2" fill="#faedcd" />
+      <!-- Pixel crescent moon -->
+      <rect x="118" y="68" width="8" height="12" fill="#faedcd" />
+      <rect x="122" y="66" width="8" height="10" fill="#1d2d28" />
+      <!-- Distant Pine Forest Silhouettes -->
+      <polygon points="56,154 74,112 92,154" fill="#1b3024" />
+      <polygon points="82,154 104,104 126,154" fill="#223b2c" />
+      <polygon points="112,154 132,118 150,154" fill="#1b3024" />
+      <rect x="56" y="142" width="94" height="14" fill="#16261d" />
+    </g>
+    <!-- Fireflies in Window -->
+    <g class="firefly-1" shape-rendering="crispEdges">
+      <rect x="78" y="114" width="4" height="4" fill="#ffd166" />
+      <rect x="112" y="96" width="3" height="3" fill="#e9c46a" />
+    </g>
+    <g class="firefly-2" shape-rendering="crispEdges">
+      <rect x="128" y="126" width="4" height="4" fill="#ffd166" />
+    </g>
+  </g>
+  <!-- Window Mullions & Sill -->
+  <g shape-rendering="crispEdges">
+    <rect x="100" y="46" width="4" height="108" fill="#5c3d22" />
+    <rect x="60" y="106" width="84" height="4" fill="#5c3d22" />
+    <rect x="48" y="154" width="108" height="8" fill="#7f4f24" />
+    <rect x="48" y="162" width="108" height="3" fill="#4a2c11" />
+  </g>
+
+  <!-- Floating Wooden Shelf & Tiny Books + Plant -->
+  <g shape-rendering="crispEdges">
+    <rect x="174" y="76" width="94" height="6" fill="#7f4f24" />
+    <rect x="182" y="82" width="6" height="6" fill="#4a2c11" />
+    <rect x="254" y="82" width="6" height="6" fill="#4a2c11" />
+    <rect x="182" y="54" width="8" height="22" fill="#bc6c25" />
+    <rect x="191" y="58" width="7" height="18" fill="#588157" />
+    <rect x="199" y="52" width="9" height="24" fill="#dda15e" />
+    <rect x="209" y="60" width="8" height="16" fill="#3a5a40" />
+    <rect x="240" y="62" width="16" height="14" fill="#b5653d" />
+    <rect x="238" y="60" width="20" height="4" fill="#c97b50" />
+    <rect x="236" y="50" width="8" height="10" fill="#588157" />
+    <rect x="244" y="46" width="10" height="14" fill="#6a994e" />
+    <rect x="254" y="52" width="8" height="10" fill="#a7c957" />
+    <rect x="252" y="68" width="6" height="14" fill="#588157" />
+    <rect x="256" y="82" width="6" height="10" fill="#a3b18a" />
+  </g>
+
+  <!-- Hanging Warm Pixel Lantern -->
+  <circle cx="300" cy="96" r="56" fill="url(#lanternGlow)" class="lantern-halo" />
+  <g shape-rendering="crispEdges">
+    <rect x="299" y="30" width="2" height="36" fill="#4a3423" />
+    <rect x="292" y="66" width="16" height="4" fill="#3b2c20" />
+    <rect x="288" y="70" width="24" height="4" fill="#5c3d22" />
+    <rect x="290" y="74" width="20" height="24" fill="#e9c46a" />
+    <rect x="294" y="78" width="12" height="16" fill="#fff3b0" />
+    <rect x="290" y="74" width="3" height="24" fill="#4a3423" />
+    <rect x="307" y="74" width="3" height="24" fill="#4a3423" />
+    <rect x="288" y="98" width="24" height="4" fill="#5c3d22" />
+    <rect x="294" y="102" width="12" height="3" fill="#3b2c20" />
+  </g>
+
+  <!-- Wooden Developer Desk -->
+  <g shape-rendering="crispEdges">
+    <rect x="44" y="210" width="280" height="12" fill="#8b5a2b" />
+    <rect x="44" y="222" width="280" height="5" fill="#5c3d22" />
+    <rect x="58" y="227" width="12" height="43" fill="#4a2c11" />
+    <rect x="298" y="227" width="12" height="43" fill="#4a2c11" />
+  </g>
+
+  <!-- Retro Pixel Monitor with Code -->
+  <circle cx="192" cy="164" r="58" fill="url(#screenGlow)" />
+  <g shape-rendering="crispEdges">
+    <rect x="182" y="196" width="20" height="10" fill="#4a3b32" />
+    <rect x="170" y="204" width="44" height="6" fill="#6b5649" />
+    <rect x="146" y="128" width="92" height="68" fill="#5c493e" />
+    <rect x="150" y="132" width="84" height="60" fill="#1b261d" />
+    <rect x="158" y="140" width="22" height="4" fill="#dda15e" />
+    <rect x="184" y="140" width="34" height="4" fill="#a3b18a" />
+    <rect x="164" y="150" width="44" height="4" fill="#6a994e" />
+    <rect x="164" y="160" width="28" height="4" fill="#e9c46a" />
+    <rect x="196" y="160" width="20" height="4" fill="#a3b18a" />
+    <rect x="158" y="170" width="36" height="4" fill="#84a98c" />
+    <rect x="158" y="180" width="14" height="4" fill="#e07a5f" />
+    <rect x="228" y="188" width="4" height="4" fill="#a7c957" />
+    <rect x="158" y="205" width="60" height="5" fill="#d8cfc4" />
+    <rect x="226" y="205" width="14" height="5" fill="#d8cfc4" />
+  </g>
+
+  <!-- Steaming Mug on Desk -->
+  <g shape-rendering="crispEdges">
+    <rect x="252" y="192" width="16" height="18" fill="#f4ede2" />
+    <rect x="268" y="196" width="5" height="10" fill="#d8cfc4" />
+    <rect x="254" y="192" width="12" height="4" fill="#6f4e37" />
+  </g>
+  <g class="steam" shape-rendering="crispEdges">
+    <rect x="256" y="180" width="3" height="6" fill="#faedcd" />
+    <rect x="262" y="176" width="3" height="8" fill="#faedcd" />
+  </g>
+
+  <!-- Lush Potted Plant Left of Desk -->
+  <g shape-rendering="crispEdges">
+    <rect x="66" y="186" width="24" height="24" fill="#bc6c25" />
+    <rect x="62" y="182" width="32" height="6" fill="#dda15e" />
+    <rect x="74" y="162" width="8" height="20" fill="#386641" />
+    <rect x="60" y="166" width="14" height="10" fill="#588157" />
+    <rect x="82" y="164" width="14" height="10" fill="#6a994e" />
+    <rect x="66" y="152" width="20" height="12" fill="#a7c957" />
+  </g>
+
+  <!-- Mossy Bushes + Cute White Forest Spirits (Steam Profile Homage) -->
+  <g shape-rendering="crispEdges">
+    <rect x="34" y="246" width="64" height="24" fill="#3a5a40" />
+    <rect x="44" y="238" width="44" height="12" fill="#588157" />
+    <g class="spirit">
+      <rect x="52" y="224" width="22" height="22" fill="#f4f1ea" />
+      <rect x="56" y="216" width="14" height="8" fill="#f4f1ea" />
+      <rect x="60" y="210" width="6" height="6" fill="#f4f1ea" />
+      <rect x="57" y="228" width="4" height="4" fill="#1d241b" />
+      <rect x="66" y="228" width="4" height="4" fill="#1d241b" />
+      <rect x="54" y="233" width="3" height="3" fill="#e07a5f" />
+      <rect x="69" y="233" width="3" height="3" fill="#e07a5f" />
+    </g>
+
+    <rect x="272" y="244" width="64" height="26" fill="#3a5a40" />
+    <rect x="280" y="236" width="48" height="12" fill="#588157" />
+    <g class="spirit-delay">
+      <rect x="292" y="220" width="22" height="22" fill="#f4f1ea" />
+      <rect x="296" y="212" width="14" height="8" fill="#f4f1ea" />
+      <rect x="300" y="206" width="6" height="6" fill="#f4f1ea" />
+      <rect x="297" y="224" width="4" height="4" fill="#1d241b" />
+      <rect x="306" y="224" width="4" height="4" fill="#1d241b" />
+      <rect x="294" y="229" width="3" height="3" fill="#e07a5f" />
+      <rect x="309" y="229" width="3" height="3" fill="#e07a5f" />
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT INFO & STACK PANEL (x: 360..916) ==================== -->
+  <!-- Top Cozy Status Tag with Handle -->
+  <rect x="360" y="34" width="268" height="26" rx="13" fill="#2c3a29" stroke="#588157" stroke-width="1.5" />
+  <circle cx="376" cy="47" r="4" fill="#a7c957" />
+  <text x="388" y="51.5" fill="#d8e2dc" font-size="11.5" font-weight="600" letter-spacing="0.6" class="mono">@Mika-shi  •  COZY FULLSTACK</text>
+
+  <!-- Name -->
+  <text x="360" y="102" fill="#faedcd" font-size="35" font-weight="800" class="sans">Hi, I'm Aiperi</text>
+
+  <!-- Role Subtitle -->
+  <text x="360" y="132" fill="#b7c4a6" font-size="16" font-weight="600" class="sans">
+    Fullstack Developer  •  C# / .NET Backend &amp; Modern Web
+  </text>
+
+  <!-- Decorative Pixel Divider -->
+  <rect x="360" y="150" width="540" height="2" fill="#4a5d43" />
+  <rect x="360" y="150" width="96" height="2" fill="#dda15e" />
+
+  <!-- Section Label -->
+  <text x="360" y="176" fill="#dda15e" font-size="11.5" font-weight="700" letter-spacing="1.4" class="mono">TECH STACK</text>
+
+  <!-- Row 1: Backend & Databases -->
+  <g transform="translate(360, 188)">
+    <!-- C# -->
+    <rect x="0" y="0" width="54" height="28" rx="7" fill="#263224" stroke="#6a994e" stroke-width="1.5" />
+    <circle cx="13" cy="14" r="3.5" fill="#a7c957" />
+    <text x="23" y="18.5" fill="#f4f1ea" font-size="12" font-weight="700" class="mono">C#</text>
+
+    <!-- .NET -->
+    <rect x="62" y="0" width="68" height="28" rx="7" fill="#263224" stroke="#6a994e" stroke-width="1.5" />
+    <circle cx="75" cy="14" r="3.5" fill="#a7c957" />
+    <text x="85" y="18.5" fill="#f4f1ea" font-size="12" font-weight="700" class="mono">.NET</text>
+
+    <!-- ASP.NET Core -->
+    <rect x="138" y="0" width="124" height="28" rx="7" fill="#263224" stroke="#6a994e" stroke-width="1.5" />
+    <circle cx="151" cy="14" r="3.5" fill="#a7c957" />
+    <text x="161" y="18.5" fill="#f4f1ea" font-size="12" font-weight="700" class="mono">ASP.NET Core</text>
+
+    <!-- EF Core -->
+    <rect x="270" y="0" width="88" height="28" rx="7" fill="#263224" stroke="#6a994e" stroke-width="1.5" />
+    <circle cx="283" cy="14" r="3.5" fill="#a7c957" />
+    <text x="293" y="18.5" fill="#f4f1ea" font-size="12" font-weight="700" class="mono">EF Core</text>
+
+    <!-- PostgreSQL -->
+    <rect x="366" y="0" width="110" height="28" rx="7" fill="#263224" stroke="#6a994e" stroke-width="1.5" />
+    <circle cx="379" cy="14" r="3.5" fill="#a7c957" />
+    <text x="389" y="18.5" fill="#f4f1ea" font-size="12" font-weight="700" class="mono">PostgreSQL</text>
+
+    <!-- xUnit -->
+    <rect x="484" y="0" width="70" height="28" rx="7" fill="#263224" stroke="#6a994e" stroke-width="1.5" />
+    <circle cx="497" cy="14" r="3.5" fill="#a7c957" />
+    <text x="507" y="18.5" fill="#f4f1ea" font-size="12" font-weight="700" class="mono">xUnit</text>
+  </g>
+
+  <!-- Row 2: Frontend, Design & DevOps -->
+  <g transform="translate(360, 224)">
+    <!-- HTML/CSS -->
+    <rect x="0" y="0" width="94" height="28" rx="7" fill="#2f251b" stroke="#dda15e" stroke-width="1.5" />
+    <circle cx="13" cy="14" r="3.5" fill="#e9c46a" />
+    <text x="23" y="18.5" fill="#faedcd" font-size="12" font-weight="700" class="mono">HTML/CSS</text>
+
+    <!-- JavaScript -->
+    <rect x="102" y="0" width="106" height="28" rx="7" fill="#2f251b" stroke="#dda15e" stroke-width="1.5" />
+    <circle cx="115" cy="14" r="3.5" fill="#e9c46a" />
+    <text x="125" y="18.5" fill="#faedcd" font-size="12" font-weight="700" class="mono">JavaScript</text>
+
+    <!-- Bootstrap -->
+    <rect x="216" y="0" width="98" height="28" rx="7" fill="#2f251b" stroke="#dda15e" stroke-width="1.5" />
+    <circle cx="229" cy="14" r="3.5" fill="#e9c46a" />
+    <text x="239" y="18.5" fill="#faedcd" font-size="12" font-weight="700" class="mono">Bootstrap</text>
+
+    <!-- Docker -->
+    <rect x="322" y="0" width="80" height="28" rx="7" fill="#263224" stroke="#84a98c" stroke-width="1.5" />
+    <circle cx="335" cy="14" r="3.5" fill="#84a98c" />
+    <text x="345" y="18.5" fill="#f4f1ea" font-size="12" font-weight="700" class="mono">Docker</text>
+
+    <!-- Figma -->
+    <rect x="410" y="0" width="74" height="28" rx="7" fill="#2f251b" stroke="#e07a5f" stroke-width="1.5" />
+    <circle cx="423" cy="14" r="3.5" fill="#e07a5f" />
+    <text x="433" y="18.5" fill="#faedcd" font-size="12" font-weight="700" class="mono">Figma</text>
+
+    <!-- Git -->
+    <rect x="492" y="0" width="62" height="28" rx="7" fill="#263224" stroke="#84a98c" stroke-width="1.5" />
+    <circle cx="505" cy="14" r="3.5" fill="#84a98c" />
+    <text x="515" y="18.5" fill="#f4f1ea" font-size="12" font-weight="700" class="mono">Git</text>
+  </g>
+</svg>
