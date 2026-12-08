@@ -54,6 +54,7 @@ I'm **Aiperi**, a **Fullstack Developer** working with **C# / .NET** on the back
         <img src="https://img.shields.io/badge/jQuery-2f251b?style=flat-square&logo=jquery&logoColor=e9c46a" alt="jQuery" />
         <img src="https://img.shields.io/badge/Bootstrap-2f251b?style=flat-square&logo=bootstrap&logoColor=e9c46a" alt="Bootstrap" />
         <img src="https://img.shields.io/badge/Figma-2f251b?style=flat-square&logo=figma&logoColor=e07a5f" alt="Figma" />
+        <img src="https://img.shields.io/badge/Unity-263224?style=flat-square&logo=unity&logoColor=84a98c" alt="Unity" />
         <img src="https://img.shields.io/badge/Docker-263224?style=flat-square&logo=docker&logoColor=84a98c" alt="Docker" />
         <img src="https://img.shields.io/badge/Git-263224?style=flat-square&logo=git&logoColor=84a98c" alt="Git" />
       </p>
@@ -68,6 +69,7 @@ I'm **Aiperi**, a **Fullstack Developer** working with **C# / .NET** on the back
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[DevVault](https://github.com/Mika-shi/DevVault)** | Bilingual (EN/RU) interview prep flashcards & reusable code snippets hub with JSON backup | `.NET 10` · `ASP.NET Core MVC` · `EF Core` · `SQLite` · `xUnit` · `Docker` |
+| **[BrickChill](https://github.com/Mika-shi/Bricks)** | Cozy 3D Lego-style assembly game with zero-hint stud snapping, procedural 3D meshes, offscreen 3D instruction booklet, and procedural Lo-Fi audio | `C#` · `Unity 6` · `Procedural 3D` · `PhysX` · `UGUI` |
 
 ---
 
